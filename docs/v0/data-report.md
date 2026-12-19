@@ -46,4 +46,30 @@ Labelled by Claude Haiku 5.5 using the README rung definitions. The first 10 (C-
 ## Limits of these numbers
 
 - The labeller was a small model with no access to account data or logs. Rung boundaries (account vs bug, bug vs a feature request) are judgement calls. C-0185 and C-0130 above look more like feature requests than code fixes, and the rung definitions do not cover that case.
-- Only the 10 trial labels were human-checked.
+- Only the 10 trial labels were human-checked before labelling.
+
+## Scored against the answer key
+
+The human scored `rungs.jsonl` against the answer key and shared only the totals. Ids were matched through each conversation's `link`, because `docs/v0/conversations.jsonl` uses its own ids that differ from the environment's ids for 170 of 300 conversations. (A first score that matched by id gave 49.0%. It compared the wrong conversations and is void.)
+
+Agreement: **225 of 300 (75.0%)**.
+
+| True rung | Agreement |
+|---|---|
+| kb | 76/111 (68.5%) |
+| account | 48/59 (81.4%) |
+| bug | 23/30 (76.7%) |
+| ops | 78/100 (78.0%) |
+
+True rung (rows) against my rung (columns):
+
+| | kb | account | bug | ops |
+|---|---|---|---|---|
+| kb | 76 | 19 | 8 | 8 |
+| account | 2 | 48 | 0 | 9 |
+| bug | 2 | 4 | 23 | 1 |
+| ops | 12 | 9 | 1 | 78 |
+
+The true split, from the row totals, is kb 111 (37.0%), account 59 (19.7%), bug 30 (10.0%), ops 100 (33.3%). The split in the table at the top is the labeller's, and it differs: kb is 6 points too low and account is 7 points too high, mainly because 19 kb conversations were labelled account.
+
+The two-problems and too-vague counts are the labeller's own judgement and have no answer-key counterpart, so they are unscored.
