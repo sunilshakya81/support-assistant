@@ -1,3 +1,13 @@
+## "before" pciture of my project
+
+| File | What it shows | Your number |
+|---|---|---|
+| docs/v0/conversations.jsonl | parse of the raw exports | 300 lines (parse matched 300 of 300) |
+| docs/v0/data-report.md | rung split | kb 30.7%, account 26.7%, bug 10.7%, ops 32.0% |
+| Step 11 score | agreement with the answer key | 75.0% (225 of 300); the first by-id score of 49.0% is void |
+| docs/v0/heldout-ids.txt + docs/v0/ingest-set.jsonl | held-out vs ingest split | 50 + 250 |
+| kb/facts.md | facts by status | 81 confirmed, 10 unconfirmed |
+
 # V0 data report: rung split of 300 conversations
 
 Source: `docs/v0/conversations.jsonl`. Labels: `docs/v0/rungs.jsonl` (id, rung, one-line reason).
