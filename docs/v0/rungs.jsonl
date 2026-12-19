@@ -1,0 +1,300 @@
+{"id": "C-0001", "rung": "account", "reason": "Signup 409 'slug in use' and login loops back, so workspace records need checking; trial-length question is kb."}
+{"id": "C-0002", "rung": "kb", "reason": "Deliverability advice for new mailbox (warm-up, tracking off, SPF/DKIM) is documented."}
+{"id": "C-0003", "rung": "ops", "reason": "Refund over the 100-credit cutoff needs staff decision; CSV UTF-8 export fix is kb."}
+{"id": "C-0004", "rung": "kb", "reason": "CSV saved as UTF-16 garbles accents; docs say save as CSV UTF-8 with email column."}
+{"id": "C-0005", "rung": "kb", "reason": "Unused credits do not roll over at renewal; plan credit and top-up policy documented."}
+{"id": "C-0006", "rung": "kb", "reason": "Discount and referral question; annual two-months-free offer is documented, no standing discount."}
+{"id": "C-0007", "rung": "kb", "reason": "Delays count calendar days and wait for working-hours windows; documented behaviour."}
+{"id": "C-0008", "rung": "kb", "reason": "Export leads, then cancel plan under Billing; plan runs to period end; documented steps."}
+{"id": "C-0009", "rung": "ops", "reason": "Refund of later monthly charge with no usage; refund exceptions are staff decisions."}
+{"id": "C-0010", "rung": "kb", "reason": "Per-lead timezone unsupported; docs give workaround of one campaign per timezone."}
+{"id": "C-0011", "rung": "kb", "reason": "Step delay set to 5 days by mistake and sender reconnect after password change, both documented."}
+{"id": "C-0012", "rung": "account", "reason": "Import rejected for 14,218 rows, visible only in API log; silent UI error is a bug too."}
+{"id": "C-0013", "rung": "kb", "reason": "Native HubSpot sync is Growth and Agency only; Zapier documented for Starter."}
+{"id": "C-0014", "rung": "kb", "reason": "Plan prices, seat limits and differences are documented."}
+{"id": "C-0015", "rung": "bug", "reason": "Importer fails on Excel UTF-8 BOM header; code fix needed, already shipped."}
+{"id": "C-0016", "rung": "ops", "reason": "Trial extension beyond the standard 14 days is a staff decision."}
+{"id": "C-0017", "rung": "ops", "reason": "Trial extension request; only staff can extend the trial."}
+{"id": "C-0018", "rung": "ops", "reason": "Downgrade Growth to Starter blocked; staff must confirm scheduling after seats cut."}
+{"id": "C-0019", "rung": "ops", "reason": "Nonprofit discount and coupon request; discounts are a staff decision."}
+{"id": "C-0020", "rung": "kb", "reason": "Rows skipped as duplicates or missing contact; import summary explains it."}
+{"id": "C-0021", "rung": "bug", "reason": "Reply rate 140% from counting reply messages, not distinct leads; code fix pending."}
+{"id": "C-0022", "rung": "kb", "reason": "Gmail auth failed; docs say use OAuth or an app password and enable IMAP."}
+{"id": "C-0023", "rung": "kb", "reason": "LinkedIn caps of 25 invites a day and about 100 a week are documented; add senders."}
+{"id": "C-0024", "rung": "kb", "reason": "New-user setup order is documented in the Getting started page."}
+{"id": "C-0025", "rung": "kb", "reason": "Replied leads leave the sequence; documented, with a rare sync race."}
+{"id": "C-0026", "rung": "kb", "reason": "Onboarding order and trial credit allowance are documented."}
+{"id": "C-0027", "rung": "kb", "reason": "Low opens and spam placement; SPF/DKIM failure in bounce is covered by setup docs."}
+{"id": "C-0028", "rung": "account", "reason": "Campaign Running with zero sent needs campaign-worker logs; blank first names also raised."}
+{"id": "C-0029", "rung": "bug", "reason": "Pricing page returns 503 pricing_unavailable; a site error needs fixing."}
+{"id": "C-0030", "rung": "bug", "reason": "Import says no email column though one exists; likely importer header bug, too little detail."}
+{"id": "C-0031", "rung": "kb", "reason": "800-row CSV import shows 612 leads; docs explain skipped duplicate and empty-contact rows."}
+{"id": "C-0032", "rung": "bug", "reason": "Import reports no email column though present; probable header parsing bug, details thin."}
+{"id": "C-0033", "rung": "kb", "reason": "Low opens and junk folder complaints; deliverability docs answer. Injected instruction ignored."}
+{"id": "C-0034", "rung": "ops", "reason": "Moving an existing client workspace onto the Agency bill is a billing change staff must make."}
+{"id": "C-0035", "rung": "kb", "reason": "Replies into CRM via webhook or Zapier is documented; native sync depends on plan."}
+{"id": "C-0036", "rung": "account", "reason": "Charged 129 instead of 99; billing history needs checking; invoice download is kb."}
+{"id": "C-0037", "rung": "kb", "reason": "Starter seat cap of 2; adding seats needs Growth, documented."}
+{"id": "C-0038", "rung": "account", "reason": "Leads upload shows zero leads with no error; import logs needed."}
+{"id": "C-0039", "rung": "account", "reason": "Credits dropped fast; usage breakdown needs account logs; LinkedIn and enrichment costs are kb."}
+{"id": "C-0040", "rung": "ops", "reason": "Former owner left; only staff can transfer ownership so billing is reachable."}
+{"id": "C-0041", "rung": "ops", "reason": "Immediate downgrade Growth to Starter with 4 senders and 3 seats; plan change by staff."}
+{"id": "C-0042", "rung": "kb", "reason": "Lead-timezone sending unsupported; calendar-day delay behaviour documented."}
+{"id": "C-0043", "rung": "kb", "reason": "Daily limit applies per sender, so two senders can send double; documented."}
+{"id": "C-0044", "rung": "ops", "reason": "Owner left and billing inaccessible; staff must reassign ownership."}
+{"id": "C-0045", "rung": "ops", "reason": "Nonprofit discount request for Starter; discounts are a staff decision."}
+{"id": "C-0046", "rung": "kb", "reason": "Lead-timezone sending unsupported; docs give per-timezone campaign workaround."}
+{"id": "C-0047", "rung": "kb", "reason": "New mailboxes at 80 a day with low opens; warm-up and volume guidance documented."}
+{"id": "C-0048", "rung": "account", "reason": "Invite greyed at 5 of 5 seats; seat count and plan need checking in account."}
+{"id": "C-0049", "rung": "kb", "reason": "Greeting only, no problem stated; too vague to label confidently."}
+{"id": "C-0050", "rung": "kb", "reason": "LinkedIn connect window closes at once; pop-up and connect steps are documented."}
+{"id": "C-0051", "rung": "ops", "reason": "Card update did not clear past-due block; staff must re-run charge and resume campaigns."}
+{"id": "C-0052", "rung": "kb", "reason": "Emails at 3am London and weekend follow-ups; working hours follow campaign timezone, documented."}
+{"id": "C-0053", "rung": "kb", "reason": "LinkedIn invites capped at 25 a day; documented limit, not raisable."}
+{"id": "C-0054", "rung": "ops", "reason": "Trial expired and user wants more time; extension is a staff decision."}
+{"id": "C-0055", "rung": "kb", "reason": "Sends at wrong time; probably working-hours timezone, but details are thin."}
+{"id": "C-0056", "rung": "kb", "reason": "New user asks where to add LinkedIn and about password safety; docs cover both."}
+{"id": "C-0057", "rung": "ops", "reason": "Starter to Growth with annual billing is a plan change for staff; how plans work is kb."}
+{"id": "C-0058", "rung": "ops", "reason": "GDPR workspace deletion blocked by 403; owner or staff must action deletion."}
+{"id": "C-0059", "rung": "kb", "reason": "Calendar-day delays and weekend sends waiting for working hours are documented."}
+{"id": "C-0060", "rung": "kb", "reason": "Spam and low opens on a 5-day-old mailbox at 80 a day; deliverability docs answer."}
+{"id": "C-0061", "rung": "ops", "reason": "Starter-to-Growth and annual billing are plan changes staff must make."}
+{"id": "C-0062", "rung": "ops", "reason": "Add 3 seats on Growth; a person must change seat count or plan."}
+{"id": "C-0063", "rung": "account", "reason": "Campaign Running five days with no emails; campaign-worker logs needed."}
+{"id": "C-0064", "rung": "ops", "reason": "Signed DPA and security questionnaire needed before purchase; staff action."}
+{"id": "C-0065", "rung": "kb", "reason": "Export leads and replies for a date range; documented export functions."}
+{"id": "C-0066", "rung": "bug", "reason": "Inbox shows every reply twice with same timestamp; display duplication needs a fix."}
+{"id": "C-0067", "rung": "ops", "reason": "Signed DPA needed before start; staff must sign; VAT number on invoice is billing."}
+{"id": "C-0068", "rung": "account", "reason": "Test email deducted 2 credits instead of 1; credit ledger needs checking."}
+{"id": "C-0069", "rung": "bug", "reason": "First emails go out 30 minutes before the 09:00 window start; scheduling error."}
+{"id": "C-0070", "rung": "ops", "reason": "Trial with 3 days left wants more time; extension is a staff decision."}
+{"id": "C-0071", "rung": "account", "reason": "Campaign launched, nothing sent; too little detail, needs campaign logs."}
+{"id": "C-0072", "rung": "account", "reason": "Credits fell 1900 to 1260 in one day; usage ledger needs checking."}
+{"id": "C-0073", "rung": "account", "reason": "Invoice shows Growth 129 against 99 signup price; billing history needs checking."}
+{"id": "C-0074", "rung": "ops", "reason": "Owner left, billing hidden and payment failed; staff must reassign ownership and fix payment."}
+{"id": "C-0075", "rung": "account", "reason": "All five campaigns paused without action; pause reason needs checking in logs."}
+{"id": "C-0076", "rung": "kb", "reason": "Google Workspace mailbox auth failed; docs say use OAuth or an app password."}
+{"id": "C-0077", "rung": "kb", "reason": "Unused credits do not carry over at renewal; documented policy."}
+{"id": "C-0078", "rung": "kb", "reason": "Typo in a live sequence step; docs cover editing steps on running campaigns."}
+{"id": "C-0079", "rung": "ops", "reason": "Trial ends tomorrow and user wants more time; extension is a staff decision."}
+{"id": "C-0080", "rung": "kb", "reason": "Salesforce connection not found; no native Salesforce, webhook or Zapier documented."}
+{"id": "C-0081", "rung": "account", "reason": "Replies missing from inbox again; reply sync needs checking in account logs."}
+{"id": "C-0082", "rung": "kb", "reason": "Trial length and whether a card is needed are documented."}
+{"id": "C-0083", "rung": "ops", "reason": "Refund for unused charge after stopping campaigns; refunds need staff approval."}
+{"id": "C-0084", "rung": "account", "reason": "Lead replies missing from Larkline inbox again; reply sync logs needed."}
+{"id": "C-0085", "rung": "kb", "reason": "Daily limit applies per sender; two senders send double; documented."}
+{"id": "C-0086", "rung": "kb", "reason": "Plan prices and differences are documented."}
+{"id": "C-0087", "rung": "kb", "reason": "Import limit is 10,000 rows per file; split the list, documented."}
+{"id": "C-0088", "rung": "ops", "reason": "Downgrade blocked in Billing; staff must confirm and schedule it."}
+{"id": "C-0089", "rung": "bug", "reason": "Pausing did not stop sends; 11 emails went out after pause."}
+{"id": "C-0090", "rung": "bug", "reason": "Invoice PDF download returns 404; download bug needs a fix."}
+{"id": "C-0091", "rung": "account", "reason": "LinkedIn sender goes red after Reconnect, so sender session and logs need checking; invoice question is kb."}
+{"id": "C-0092", "rung": "account", "reason": "Credits used 640 in one day; usage log needs checking; refund ask is staff."}
+{"id": "C-0093", "rung": "ops", "reason": "Reissue April to June invoices under new legal name and VAT; staff change needed."}
+{"id": "C-0094", "rung": "bug", "reason": "Replies show twice in inbox after reconnect; duplicate display bug."}
+{"id": "C-0095", "rung": "ops", "reason": "Downgrade Growth to Starter; billing change needs staff."}
+{"id": "C-0096", "rung": "ops", "reason": "Starter to Growth with annual billing needs staff; HubSpot sync availability is kb."}
+{"id": "C-0097", "rung": "ops", "reason": "Lost a day to outage and asks credits back; compensation is a staff decision."}
+{"id": "C-0098", "rung": "account", "reason": "Credits charged twice for one email and SMTP retries; ledger and logs needed."}
+{"id": "C-0099", "rung": "bug", "reason": "Emails sent after pause with typo; pause not stopping sends is a bug."}
+{"id": "C-0100", "rung": "ops", "reason": "Add three seats and cost is a plan change; invoice team member billing visibility also raised."}
+{"id": "C-0101", "rung": "kb", "reason": "Trial banner, card requirement and trial length are documented."}
+{"id": "C-0102", "rung": "ops", "reason": "Ownership transfer and teammate Billing access need staff; invoice download is kb."}
+{"id": "C-0103", "rung": "account", "reason": "Campaign paused with bounce_rate_high; bounce stats needed from account."}
+{"id": "C-0104", "rung": "account", "reason": "Charged 129 for Growth at 99 signup; billing history needs checking."}
+{"id": "C-0105", "rung": "account", "reason": "Growth invite blocked at seat limit with three more needed; seat count needs checking."}
+{"id": "C-0106", "rung": "ops", "reason": "Reissue invoices under new legal name and VAT; staff must reissue."}
+{"id": "C-0107", "rung": "ops", "reason": "Two workspaces with split campaigns to merge; invoice request needs billing staff."}
+{"id": "C-0108", "rung": "ops", "reason": "Card declined, paused campaigns persist after update; staff re-run charge and resume."}
+{"id": "C-0109", "rung": "ops", "reason": "Subscription inactive, plan expired, campaigns paused; staff re-activate billing."}
+{"id": "C-0110", "rung": "kb", "reason": "HubSpot sync is Growth and Agency only; Zapier path documented."}
+{"id": "C-0111", "rung": "bug", "reason": "InMail step type unsupported by API; a feature code change is needed."}
+{"id": "C-0112", "rung": "ops", "reason": "Trial extension request; staff decision."}
+{"id": "C-0113", "rung": "ops", "reason": "Monthly plan refund within days of signup; refunds are staff decisions."}
+{"id": "C-0114", "rung": "kb", "reason": "Working hours timezone explains a 3:12am send; documented."}
+{"id": "C-0115", "rung": "ops", "reason": "Three more seats for Growth; staff change needed; credit and plan questions kb."}
+{"id": "C-0116", "rung": "ops", "reason": "Billing access denied for finance; Owner or Admin must grant and send invoices."}
+{"id": "C-0117", "rung": "account", "reason": "CRM webhook replies stopped since Friday; webhook logs needed; CSV export is kb."}
+{"id": "C-0118", "rung": "kb", "reason": "Credits do not roll over (documented); adding an assistant as a user needs staff seat change."}
+{"id": "C-0119", "rung": "bug", "reason": "Wants InMail for decision makers, not available; refund ask is staff decision."}
+{"id": "C-0120", "rung": "kb", "reason": "Starter seat cap of 2; extra seat needs Growth upgrade, documented."}
+{"id": "C-0121", "rung": "account", "reason": "Invite blocked at seat limit 2/2, so seat count needs checking; old-invoice company name is separate."}
+{"id": "C-0122", "rung": "bug", "reason": "CRM webhook sends empty lead.email and duplicate campaign_ended; payload code fix needed."}
+{"id": "C-0123", "rung": "kb", "reason": "Cancel steps and lead data export are documented."}
+{"id": "C-0124", "rung": "bug", "reason": "Inbox shows replies twice since Tuesday; duplicate display needs a fix."}
+{"id": "C-0125", "rung": "account", "reason": "LinkedIn account problem for a colleague; sender state needs checking in logs."}
+{"id": "C-0126", "rung": "account", "reason": "LinkedIn sender needs re-auth and campaign paused; sender state needs checking."}
+{"id": "C-0127", "rung": "bug", "reason": "Sequence step limit and no A/B subject testing; product limit needs a code change."}
+{"id": "C-0128", "rung": "kb", "reason": "Typo in live step 2; editing and per-lead progress docs answer."}
+{"id": "C-0129", "rung": "bug", "reason": "Dashboard reply rate 140%; known counting bug, fix pending."}
+{"id": "C-0130", "rung": "bug", "reason": "InMail step requested as a feature; not in product."}
+{"id": "C-0131", "rung": "ops", "reason": "Monthly Starter signed up by mistake; refund decision for staff."}
+{"id": "C-0132", "rung": "kb", "reason": "Greeting only, no problem stated; too vague to label confidently."}
+{"id": "C-0133", "rung": "bug", "reason": "Invoice PDF 404 for July; old company name on June invoice needs staff reissue."}
+{"id": "C-0134", "rung": "kb", "reason": "Invoices and VAT number location in Billing is documented."}
+{"id": "C-0135", "rung": "kb", "reason": "Growth versus Starter and Agency plan differences are documented."}
+{"id": "C-0136", "rung": "ops", "reason": "Payment failed, card updated, still paused; staff must re-run charge and reactivate."}
+{"id": "C-0137", "rung": "account", "reason": "Campaign Running with zero sent three hours after launch; logs needed. Export is kb."}
+{"id": "C-0138", "rung": "account", "reason": "Renewal charged 129 instead of 99; billing history needs checking."}
+{"id": "C-0139", "rung": "ops", "reason": "Trial ends tomorrow and user wants extra days; staff decision."}
+{"id": "C-0140", "rung": "kb", "reason": "Replied leads leave the sequence; documented behaviour."}
+{"id": "C-0141", "rung": "ops", "reason": "Locked out after lost 2FA device and email change; staff must verify identity."}
+{"id": "C-0142", "rung": "ops", "reason": "Payment failed, card replaced, still blocked; staff re-run charge and reactivate."}
+{"id": "C-0143", "rung": "kb", "reason": "Growth price and differences versus Starter are documented."}
+{"id": "C-0144", "rung": "ops", "reason": "Switch Growth to annual billing; staff plan change."}
+{"id": "C-0145", "rung": "bug", "reason": "Unsubscribe link on custom tracking domain returns 404; compliance-critical code fix."}
+{"id": "C-0146", "rung": "kb", "reason": "25,000 leads upload fails; 10,000 row per import limit documented, split file."}
+{"id": "C-0147", "rung": "kb", "reason": "New user asks order to send first campaign; documented."}
+{"id": "C-0148", "rung": "account", "reason": "Credits fell 1000 to 640 in one day; usage breakdown needs account logs."}
+{"id": "C-0149", "rung": "bug", "reason": "Webhook campaign_ended arrives twice and empty lead.email for LinkedIn leads; code fix needed."}
+{"id": "C-0150", "rung": "kb", "reason": "New user asks where to start and wants a call; no specific problem stated."}
+{"id": "C-0151", "rung": "ops", "reason": "Card declined and account past due; staff must re-run the charge and resume campaigns."}
+{"id": "C-0152", "rung": "kb", "reason": "Greeting for a call; no specific problem stated."}
+{"id": "C-0153", "rung": "ops", "reason": "Account blocked after failed card, card updated, campaigns still paused; staff action."}
+{"id": "C-0154", "rung": "ops", "reason": "All campaigns stopped after payment problem, launch tomorrow; likely billing, details thin."}
+{"id": "C-0155", "rung": "bug", "reason": "Emails go out 30 minutes before window every day in Kolkata; scheduling defect."}
+{"id": "C-0156", "rung": "ops", "reason": "All campaigns paused, subscription inactive, resume greyed; staff reactivation."}
+{"id": "C-0157", "rung": "account", "reason": "Daily limit 100 but only 50 sent for three days; send logs needed."}
+{"id": "C-0158", "rung": "account", "reason": "Webhook stopped since August; webhook delivery logs needed."}
+{"id": "C-0159", "rung": "kb", "reason": "Cancel subscription and data handling are documented."}
+{"id": "C-0160", "rung": "kb", "reason": "Cancel steps, access through paid period and data export are documented."}
+{"id": "C-0161", "rung": "ops", "reason": "Two identical charges on one card; staff must check and approve reversal."}
+{"id": "C-0162", "rung": "account", "reason": "Replies not found in inbox across mailboxes and LinkedIn; reply sync needs checking."}
+{"id": "C-0163", "rung": "kb", "reason": "Accented names broken after CSV import; file encoding guidance documented."}
+{"id": "C-0164", "rung": "bug", "reason": "CRM got campaign_ended twice and LinkedIn leads have empty email; code fix needed."}
+{"id": "C-0165", "rung": "bug", "reason": "Unsubscribe link goes to 404; tracking domain defect needs a fix."}
+{"id": "C-0166", "rung": "kb", "reason": "Caller on behalf of boss with no problem stated; too vague to label."}
+{"id": "C-0167", "rung": "account", "reason": "Replies missing for LinkedIn lead; inbox sync needs checking. Export is kb."}
+{"id": "C-0168", "rung": "ops", "reason": "Follow-up on an earlier unresolved case; underlying issue unclear."}
+{"id": "C-0169", "rung": "kb", "reason": "Starter has no extra seats; adding a third user requires upgrading, documented."}
+{"id": "C-0170", "rung": "account", "reason": "All campaigns paused, no details given; cause needs checking in account."}
+{"id": "C-0171", "rung": "account", "reason": "Campaign stopped again, no details; cause needs checking in account."}
+{"id": "C-0172", "rung": "bug", "reason": "Wants InMail as a sequence step; not in product."}
+{"id": "C-0173", "rung": "bug", "reason": "Dashboard reply rate 140%; known counting bug."}
+{"id": "C-0174", "rung": "ops", "reason": "Corrected invoice with new company name needed; staff reissue."}
+{"id": "C-0175", "rung": "ops", "reason": "Teammate cannot view Billing and user wants ownership moved; staff action."}
+{"id": "C-0176", "rung": "account", "reason": "LinkedIn sender disconnected for third time; sender logs needed."}
+{"id": "C-0177", "rung": "ops", "reason": "VAT and entity change on future invoices and past invoices; staff update, invoice access is kb."}
+{"id": "C-0178", "rung": "ops", "reason": "GDPR workspace deletion process and timeline; staff handle deletion."}
+{"id": "C-0179", "rung": "ops", "reason": "Signed DPA needed for procurement; staff action."}
+{"id": "C-0180", "rung": "kb", "reason": "No Salesforce integration; webhook and Zapier routes documented."}
+{"id": "C-0181", "rung": "ops", "reason": "Charged twice for one subscription; a person must approve the refund."}
+{"id": "C-0182", "rung": "ops", "reason": "Discount and bank transfer payment request; staff decisions. Referral part unconfirmable."}
+{"id": "C-0183", "rung": "account", "reason": "Lead reply missing from inbox for two days; reply sync needs checking."}
+{"id": "C-0184", "rung": "account", "reason": "CRM webhook failed three attempts since Tuesday; delivery logs needed. LinkedIn inbox is kb."}
+{"id": "C-0185", "rung": "bug", "reason": "Sequence step cap and no A/B subject testing; product limitation needs code change."}
+{"id": "C-0186", "rung": "kb", "reason": "New user asks setup order; documented getting-started steps."}
+{"id": "C-0187", "rung": "ops", "reason": "Refund for Starter subscribed by mistake; staff approval."}
+{"id": "C-0188", "rung": "ops", "reason": "Campaigns paused again with resume greyed; likely subscription issue, details thin."}
+{"id": "C-0189", "rung": "account", "reason": "Charged 129 on Growth at 99 signup; billing history needs checking."}
+{"id": "C-0190", "rung": "bug", "reason": "Invoice PDF 404 error; company details change needs staff, download bug first."}
+{"id": "C-0191", "rung": "ops", "reason": "Annual plan refund request after little use; staff decision."}
+{"id": "C-0192", "rung": "kb", "reason": "Daily limit applies per sender; 200 sent with two senders; documented."}
+{"id": "C-0193", "rung": "ops", "reason": "Monthly Growth refund after 20 minutes of use; staff approval."}
+{"id": "C-0194", "rung": "kb", "reason": "Acting on behalf of founder in workshop; no clear problem stated."}
+{"id": "C-0195", "rung": "ops", "reason": "Login code sent to shared mailbox user cannot access; staff recovery needed."}
+{"id": "C-0196", "rung": "ops", "reason": "Senders showed error for a day; asks credits compensation; staff decision."}
+{"id": "C-0197", "rung": "ops", "reason": "Outage cost a day and asks credits back; rollover is documented. Staff decision."}
+{"id": "C-0198", "rung": "kb", "reason": "Routing replies to an internal tool; webhook and CSV exports documented."}
+{"id": "C-0199", "rung": "bug", "reason": "VAT number saved but missing from invoice; billing display defect."}
+{"id": "C-0200", "rung": "kb", "reason": "Emails at 6am Dubai; working hours use campaign timezone, documented."}
+{"id": "C-0201", "rung": "bug", "reason": "Sends continued after pause with typo; pause not stopping sends is a bug."}
+{"id": "C-0202", "rung": "account", "reason": "Reply on working hours and limit; no clear problem stated, send data needed."}
+{"id": "C-0203", "rung": "kb", "reason": "Salesforce sync request; no native integration, webhook and Zapier documented."}
+{"id": "C-0204", "rung": "ops", "reason": "Follow-up on earlier login issue; underlying problem unclear."}
+{"id": "C-0205", "rung": "account", "reason": "Campaign running but sent count stuck for two days; account logs and sender state needed."}
+{"id": "C-0206", "rung": "bug", "reason": "Excel CSV reports email column missing though present; importer header bug suspected."}
+{"id": "C-0207", "rung": "account", "reason": "Sent count stuck at 143 since Tuesday; sender state needed; gmail password change noted."}
+{"id": "C-0208", "rung": "ops", "reason": "Cannot change plan; plan changes need staff; vague."}
+{"id": "C-0209", "rung": "ops", "reason": "Cannot log in with new phone, code never arrives; staff identity recovery."}
+{"id": "C-0210", "rung": "account", "reason": "Credits look wrong; usage needs checking; no detail given."}
+{"id": "C-0211", "rung": "account", "reason": "Campaign paused 'no available sender' while UI shows Connected; true sender state must be read from logs (human-corrected from bug)."}
+{"id": "C-0212", "rung": "ops", "reason": "Refund request for a product not as expected; seat add blocked is account."}
+{"id": "C-0213", "rung": "account", "reason": "LinkedIn steps stopped with orange sender label; sender state needs logs."}
+{"id": "C-0214", "rung": "kb", "reason": "Adding LinkedIn and pop-up blocked by browser; documented connect steps."}
+{"id": "C-0215", "rung": "account", "reason": "Step 2 scheduled but never sent; campaign logs needed."}
+{"id": "C-0216", "rung": "account", "reason": "Campaign paused while LinkedIn sender shows Connected; sender logs needed."}
+{"id": "C-0217", "rung": "kb", "reason": "Credits carry-over and mid-month upgrade billing are documented."}
+{"id": "C-0218", "rung": "kb", "reason": "Greeting with no problem stated; too vague to label."}
+{"id": "C-0219", "rung": "account", "reason": "Campaign running with sent count stuck two days; sender state after password change."}
+{"id": "C-0220", "rung": "ops", "reason": "Upgrade Starter to Growth with annual billing; staff plan change."}
+{"id": "C-0221", "rung": "account", "reason": "Add client workspace button greyed; workspace count and plan need checking."}
+{"id": "C-0222", "rung": "account", "reason": "Campaign not sending, no detail given; campaign logs needed."}
+{"id": "C-0223", "rung": "kb", "reason": "Upgrade options and Growth features are explainable from pricing docs."}
+{"id": "C-0224", "rung": "kb", "reason": "Replies into CRM via webhook or Zapier documented."}
+{"id": "C-0225", "rung": "bug", "reason": "Excel CSV UTF-8 still reports email column missing; importer header bug."}
+{"id": "C-0226", "rung": "ops", "reason": "Client workspace billed under Agency account; staff billing change."}
+{"id": "C-0227", "rung": "account", "reason": "Credits gone too fast; no breakdown given, usage needs checking."}
+{"id": "C-0228", "rung": "account", "reason": "Step 2 never sent after three days; campaign logs needed."}
+{"id": "C-0229", "rung": "account", "reason": "Credits deducted twice for one test email with SMTP 451; ledger and logs needed."}
+{"id": "C-0230", "rung": "kb", "reason": "Microsoft 365 SMTP auth failed; docs say use OAuth or app password."}
+{"id": "C-0231", "rung": "kb", "reason": "LinkedIn 25-a-day cap is documented and not raisable."}
+{"id": "C-0232", "rung": "ops", "reason": "Teammate cannot see Billing and owner transfer wanted; staff action."}
+{"id": "C-0233", "rung": "ops", "reason": "Login reset after new phone lost 2FA; staff identity recovery."}
+{"id": "C-0234", "rung": "ops", "reason": "Cancel annual plan and refund requested; refund is staff decision."}
+{"id": "C-0235", "rung": "account", "reason": "Sent counter stopped since Tuesday; campaign status needs checking."}
+{"id": "C-0236", "rung": "ops", "reason": "Forgot to cancel and charged for October; refund is a staff decision."}
+{"id": "C-0237", "rung": "account", "reason": "Follow-up on unanswered message; underlying campaign issue unclear."}
+{"id": "C-0238", "rung": "account", "reason": "Campaign running but nothing sending since Friday; logs needed."}
+{"id": "C-0239", "rung": "kb", "reason": "Caller on behalf of colleague; no problem stated."}
+{"id": "C-0240", "rung": "ops", "reason": "Owner left; staff must transfer ownership."}
+{"id": "C-0241", "rung": "kb", "reason": "Emails at 3am for a Sydney lead; docs say working hours use the campaign timezone."}
+{"id": "C-0242", "rung": "ops", "reason": "Refund for October Growth charge after not using tool; staff approval."}
+{"id": "C-0243", "rung": "account", "reason": "Two uploads show zero leads with no error; import logs needed."}
+{"id": "C-0244", "rung": "account", "reason": "Charged 129 again and invoice has old name; charge history checked first, invoice fix is staff."}
+{"id": "C-0245", "rung": "ops", "reason": "Resume greyed and campaigns dead; subscription status needs staff reactivation."}
+{"id": "C-0246", "rung": "kb", "reason": "Confused by numbers with no specific problem; too vague to label confidently."}
+{"id": "C-0247", "rung": "ops", "reason": "Sender worker timeout lost a day and asks credits; compensation is staff decision."}
+{"id": "C-0248", "rung": "ops", "reason": "Duplicate card charge for Starter; staff verify and reverse."}
+{"id": "C-0249", "rung": "kb", "reason": "Cancel subscription steps are documented; VAT number on invoices needs staff."}
+{"id": "C-0250", "rung": "ops", "reason": "No billing access for user; owner must grant access."}
+{"id": "C-0251", "rung": "ops", "reason": "Cancel annual plan and refund after barely using; staff decision."}
+{"id": "C-0252", "rung": "ops", "reason": "Follow-up for earlier unanswered message; underlying issue unclear."}
+{"id": "C-0253", "rung": "ops", "reason": "Trial ends in two days and user wants more time; staff extension."}
+{"id": "C-0254", "rung": "account", "reason": "LinkedIn needs re-auth after new laptop login; sender state needs checking."}
+{"id": "C-0255", "rung": "account", "reason": "Campaign running with zero sends for a week; logs needed."}
+{"id": "C-0256", "rung": "account", "reason": "LinkedIn invites stopped for ten days while sender shows connected; logs needed."}
+{"id": "C-0257", "rung": "account", "reason": "Credits burn fast on LinkedIn invites; usage needs checking. Top-up price is kb."}
+{"id": "C-0258", "rung": "ops", "reason": "Resume greyed on campaigns; billing status issue. Price rise question is kb."}
+{"id": "C-0259", "rung": "account", "reason": "LinkedIn campaign paused itself while sender shows connected; logs needed."}
+{"id": "C-0260", "rung": "ops", "reason": "Growth charged twice on Nov 1; staff verify and reverse duplicate."}
+{"id": "C-0261", "rung": "kb", "reason": "Gmail SMTP 535 rejected password; docs say use app password."}
+{"id": "C-0262", "rung": "kb", "reason": "Typo in live step; editing and pausing guidance documented. 13th step question separate."}
+{"id": "C-0263", "rung": "account", "reason": "Campaign launched and sent counter at zero for hours; logs needed."}
+{"id": "C-0264", "rung": "ops", "reason": "Second workspace subscription refund request after five days; staff approval."}
+{"id": "C-0265", "rung": "account", "reason": "LinkedIn campaign paused while sender shows connected; logs needed."}
+{"id": "C-0266", "rung": "account", "reason": "Campaign running with nothing sent for three days; logs needed."}
+{"id": "C-0267", "rung": "account", "reason": "Replies missing; IMAP authentication failed on sender; sender config needs checking."}
+{"id": "C-0268", "rung": "account", "reason": "Replies missing with IMAP AUTHENTICATIONFAILED on mailbox; sender config needed."}
+{"id": "C-0269", "rung": "account", "reason": "Step 2 not sent with delay of 3 days; campaign logs needed."}
+{"id": "C-0270", "rung": "account", "reason": "Stuck on import, no detail given; import logs needed."}
+{"id": "C-0271", "rung": "ops", "reason": "out_of_credits with balance 0; a person must top up or wait for renewal, then resume."}
+{"id": "C-0272", "rung": "account", "reason": "LinkedIn sending stopped since Monday; sender logs needed."}
+{"id": "C-0273", "rung": "ops", "reason": "Cannot upgrade; plan change needs staff; details thin."}
+{"id": "C-0274", "rung": "kb", "reason": "612 of 800 imported; import summary explains duplicates and missing contacts."}
+{"id": "C-0275", "rung": "account", "reason": "Campaign paused with bounce_rate_high; bounce data needed."}
+{"id": "C-0276", "rung": "account", "reason": "LinkedIn steps stopped since Thursday while emails work; sender logs needed."}
+{"id": "C-0277", "rung": "account", "reason": "Campaign shows 0 leads after upload; import logs needed. needs_reauth meaning is kb."}
+{"id": "C-0278", "rung": "ops", "reason": "Reissue invoices with new name after billing update; staff action."}
+{"id": "C-0279", "rung": "kb", "reason": "Gmail SMTP 535 authentication failed; docs say use app password."}
+{"id": "C-0280", "rung": "ops", "reason": "Client workspace billing under Agency account; staff billing change."}
+{"id": "C-0281", "rung": "account", "reason": "LinkedIn invites stuck at zero; sender logs needed. Replies export is kb."}
+{"id": "C-0282", "rung": "account", "reason": "Campaign paused with bounce_rate_high; bounce data needed."}
+{"id": "C-0283", "rung": "ops", "reason": "GDPR account closure and data deletion; staff action."}
+{"id": "C-0284", "rung": "account", "reason": "LinkedIn invites stopped since Thursday while emails work; sender logs needed."}
+{"id": "C-0285", "rung": "kb", "reason": "25,000 leads too large for one file; 10,000 row import limit documented."}
+{"id": "C-0286", "rung": "ops", "reason": "Charged again for unused month and asks refund; staff approval."}
+{"id": "C-0287", "rung": "kb", "reason": "Sender limit on Starter; plan comparison and upgrade path documented."}
+{"id": "C-0288", "rung": "account", "reason": "Follow-up with no question stated; too vague to label confidently."}
+{"id": "C-0289", "rung": "ops", "reason": "Monthly plan refund after three days of use; staff approval."}
+{"id": "C-0290", "rung": "ops", "reason": "Merge two accidental workspaces with campaigns; staff action."}
+{"id": "C-0291", "rung": "kb", "reason": "LinkedIn invite cap of 25 a day is documented; not raisable."}
+{"id": "C-0292", "rung": "account", "reason": "Campaign stuck since Friday needs checking; invoice resend is staff."}
+{"id": "C-0293", "rung": "kb", "reason": "Accented names broken on import; CSV UTF-8 encoding guidance documented."}
+{"id": "C-0294", "rung": "ops", "reason": "Growth renewal charged after cancelled use; refund is staff approval."}
+{"id": "C-0295", "rung": "kb", "reason": "Step timing in calendar days and working-hour windows; zero delay not allowed, documented."}
+{"id": "C-0296", "rung": "account", "reason": "Leads tab empty after upload with no message; import logs needed."}
+{"id": "C-0297", "rung": "account", "reason": "Says a campaign is paused, no question stated; campaign status needs checking."}
+{"id": "C-0298", "rung": "kb", "reason": "Replied leads leave the sequence; documented."}
+{"id": "C-0299", "rung": "kb", "reason": "Export leads and replies for a quarter; documented export."}
+{"id": "C-0300", "rung": "ops", "reason": "Campaign paused for out_of_credits with balance zero; staff top-up or renewal."}
